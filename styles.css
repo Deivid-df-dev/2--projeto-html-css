@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: uppercase;
+    font-family: "Saira", sans-serif;
+}
+
+.menu {
+    margin: 25px 70px;
+
+    a:active {
+        color: chartreuse;
+    }
+}
+
+.header {
+    margin: 15px;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+#button1 {
+    margin-left: 15px;
+    background-color: black;
+    color: rgb(211, 208, 199);
+    border-radius: 22px;
+    width: 130px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.positive {
+    height: 468px;
+    width: 400px;
+    margin-left: 85px;
+    display: inline-block;
+    margin-top: 163px 0 0 123px;
+}
+
+.grupo {
+    display: inline-block;
+    text-align: center;
+    margin-bottom: 50px;
+    width: 420px;
+    margin-left: 40px;
+}
+
+.moro {
+    color: blue;
+    margin-top: 20px;
+    background-color: black;
+    color: rgb(211, 208, 199);
+    border-radius: 22px;
+    width: 330px;
+    height: 60px;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.moro:hover {
+    color: red;
+    background-color: blue;
+}
